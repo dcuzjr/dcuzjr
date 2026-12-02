@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-label="dcuzjr terminal">
+  <defs>
+    <radialGradient id="screen" cx="50%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#0b2412"/><stop offset="0.65" stop-color="#05140a"/><stop offset="1" stop-color="#010603"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.75"/>
+    </radialGradient>
+    <linearGradient id="bezel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3a36"/><stop offset="1" stop-color="#1c1c1a"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity="0.28"/>
+    </pattern>
+    <filter id="glow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      text { font-family: "Courier New", Courier, "Liberation Mono", monospace; font-size: 17px; white-space: pre; }
+      .cmd { fill: #8dffad; font-weight: bold; }
+      .out { fill: #33ff66; }
+      .cursor { fill: #8dffad; }
+    </style>
+  </defs>
+  <rect width="0" height="0"><animate id="loop" attributeName="width" from="0" to="0" begin="0s;loop.end" dur="19.23s"/></rect>
+  <rect x="6" y="6" width="888" height="548" rx="34" fill="url(#bezel)"/>
+  <rect x="30" y="30" width="840" height="500" rx="26" fill="url(#screen)"/>
+  <g filter="url(#glow)">
+  <clipPath id="c0"><rect x="62" y="75" height="27" width="0">
+    <set attributeName="width" to="0" begin="loop.begin"/>
+    <set attributeName="width" to="51.0" begin="loop.begin+0.80s"/>
+    <animate attributeName="width" values="51.0;61.2;71.4;81.6;91.8;102.0;118.2" calcMode="discrete" begin="loop.begin+0.80s" dur="0.45s" fill="freeze"/>
+  </rect></clipPath>
+  <text x="64" y="92" clip-path="url(#c0)" class="cmd">C:\&gt; whoami</text>
+  <clipPath id="c1"><rect x="62" y="102" height="27" width="0">
+    <set attributeName="width" to="0" begin="loop.begin"/>
+    <set attributeName="width" to="0.0" begin="loop.begin+1.70s"/>
+    <animate attributeName="width" values="0.0;10.2;20.4;30.6;40.8;51.0;61.2;71.4;81.6;91.8;102.0;112.2;122.4;132.6;142.8;153.0;163.2;173.4;183.6;193.8;204.0;214.2;224.4;234.6;244.8;255.0;265.2;275.4;285.6;295.8;306.0;316.2;326.4;336.6;346.8;357.0;367.2;377.4;387.6;397.8;414.0" calcMode="discrete" begin="loop.begin+1.70s" dur="0.64s" fill="freeze"/>
+  </rect></clipPath>
+  <text x="64" y="119" clip-path="url(#c1)" class="out">dcuzjr :: Independent Software Developer</text>
+  <clipPath id="c3"><rect x="62" y="156" height="27" width="0">
+    <set attributeName="width" to="0" begin="loop.begin"/>
+    <set attributeName="width" to="51.0" begin="loop.begin+2.71s"/>
+    <animate attributeName="width" values="51.0;61.2;71.4;81.6;91.8;102.0;112.2;122.4;132.6;142.8;153.0;163.2;173.4;183.6;199.8" calcMode="discrete" begin="loop.begin+2.71s" dur="1.05s" fill="freeze"/>
+  </rect></clipPath>
+  <text x="64" y="173" clip-path="url(#c3)" class="cmd">C:\&gt; type about.txt</text>
+  <clipPath id="c4"><rect x="62" y="183" height="27" width="0">
+    <set attributeName="width" to="0" begin="loop.begin"/>
+    <set attributeName="width" to="0.0" begin="loop.begin+4.21s"/>
+    <animate attributeName="width" values="0.0;10.2;20.4;30.6;40.8;51.0;61.2;71.4;81.6;91.8;102.0;112.2;122.4;132.6;142.8;153.0;163.2;173.4;183.6;193.8;204.0;214.2;224.4;234.6;244.8;255.0;265.2;275.4;285.6;295.8;306.0;316.2;326.4;336.6;346.8;357.0;367.2;377.4;387.6;397.8;408.0;418.2;428.4;438.6;448.8;459.0;469.2;479.4;489.6;499.8;510.0;520.2;530.4;546.6" calcMode="discrete" begin="loop.begin+4.21s" dur="0.85s" fill="freeze"/>
+  </rect></clipPath>
+  <text x="64" y="200" clip-path="url(#c4)" class="out">Self-employed developer. Founder of Forever Young RP,</text>
+  <clipPath id="c5"><rect x="62" y="210" height="27" width="0">
+    <set attributeName="width" to="0" begin="loop.begin"/>
+    <set attributeName="width" to="0.0" begin="loop.begin+5.18s"/>
+    <animate attributeName="width" values="0.0;10.2;20.4;30.6;40.8;51.0;61.2;71.4;81.6;91.8;102.0;112.2;122.4;132.6;142.8;153.0;163.2;173.4;183.6;193.8;204.0;214.2;224.4;234.6;244.8;255.0;265.2;275.4;285.6;295.8;306.0;316.2;326.4;336.6;346.8;357.0;367.2;377.4;387.6;397.8;408.0;418.2;428.4;438.6;448.8;459.0;469.2;485.4" calcMode="discrete" begin="loop.begin+5.18s" dur="0.75s" fill="freeze"/>
+  </rect></clipPath>
+  <text x="64" y="227" clip-path="url(#c5)" class="out">a FiveM roleplay server in development on Qbox.</text>
+  <clipPath id="c7"><rect x="62" y="264" height="27" width="0">
+    <set attributeName="width" to="0" begin="loop.begin"/>
+    <set attributeName="width" to="51.0" begin="loop.begin+6.30s"/>
+    <animate attributeName="width" values="51.0;61.2;71.4;81.6;91.8;102.0;112.2;122.4;132.6;142.8;153.0;163.2;173.4;183.6;199.8" calcMode="discrete" begin="loop.begin+6.30s" dur="1.05s" fill="freeze"/>
+  </rect></clipPath>
+  <text x="64" y="281" clip-path="url(#c7)" class="cmd">C:\&gt; type focus.txt</text>
+  <clipPath id="c8"><rect x="62" y="291" height="27" width="0">
+    <set attributeName="width" to="0" begin="loop.begin"/>
+    <set attributeName="width" to="0.0" begin="loop.begin+7.80s"/>
+    <animate attributeName="width" values="0.0;10.2;20.4;30.6;40.8;51.0;61.2;71.4;81.6;91.8;102.0;112.2;122.4;132.6;142.8;153.0;163.2;173.4;183.6;193.8;204.0;214.2;224.4;234.6;244.8;255.0;265.2;275.4;285.6;295.8;306.0;316.2;326.4;336.6;346.8;357.0;367.2;377.4;387.6;397.8;408.0;418.2;428.4;438.6;448.8;459.0;469.2;479.4;489.6;499.8;516.0" calcMode="discrete" begin="loop.begin+7.80s" dur="0.80s" fill="freeze"/>
+  </rect></clipPath>
+  <text x="64" y="308" clip-path="url(#c8)" class="out"> &gt; Server-side scripting and integrations for Qbox</text>
+  <clipPath id="c9"><rect x="62" y="318" height="27" width="0">
+    <set attributeName="width" to="0" begin="loop.begin"/>
+    <set attributeName="width" to="0.0" begin="loop.begin+8.72s"/>
+    <animate attributeName="width" values="0.0;10.2;20.4;30.6;40.8;51.0;61.2;71.4;81.6;91.8;102.0;112.2;122.4;132.6;142.8;153.0;163.2;173.4;183.6;193.8;204.0;214.2;224.4;234.6;244.8;255.0;265.2;275.4;285.6;295.8;306.0;316.2;326.4;336.6;346.8;357.0;367.2;377.4;387.6;397.8;408.0;418.2;428.4;438.6;448.8;459.0;469.2;479.4;489.6;499.8;510.0;520.2;530.4;540.6;550.8;561.0;571.2;581.4;597.6" calcMode="discrete" begin="loop.begin+8.72s" dur="0.93s" fill="freeze"/>
+  </rect></clipPath>
+  <text x="64" y="335" clip-path="url(#c9)" class="out"> &gt; Lightweight web interfaces (Svelte, vanilla JavaScript)</text>
+  <clipPath id="c10"><rect x="62" y="345" height="27" width="0">
+    <set attributeName="width" to="0" begin="loop.begin"/>
+    <set attributeName="width" to="0.0" begin="loop.begin+9.77s"/>
+    <animate attributeName="width" values="0.0;10.2;20.4;30.6;40.8;51.0;61.2;71.4;81.6;91.8;102.0;112.2;122.4;132.6;142.8;153.0;163.2;173.4;183.6;193.8;204.0;214.2;224.4;234.6;244.8;255.0;265.2;275.4;285.6;295.8;306.0;316.2;326.4;336.6;346.8;357.0;367.2;377.4;387.6;397.8;408.0;418.2;428.4;438.6;448.8;459.0;469.2;479.4;489.6;499.8;510.0;520.2;530.4;540.6;556.8" calcMode="discrete" begin="loop.begin+9.77s" dur="0.86s" fill="freeze"/>
+  </rect></clipPath>
+  <text x="64" y="362" clip-path="url(#c10)" class="out"> &gt; Practical tools for time, pay and workflow tracking</text>
+  <clipPath id="c12"><rect x="62" y="399" height="27" width="0">
+    <set attributeName="width" to="0" begin="loop.begin"/>
+    <set attributeName="width" to="51.0" begin="loop.begin+11.00s"/>
+    <animate attributeName="width" values="51.0;61.2;71.4;81.6;91.8;108.0" calcMode="discrete" begin="loop.begin+11.00s" dur="0.38s" fill="freeze"/>
+  </rect></clipPath>
+  <text x="64" y="416" clip-path="url(#c12)" class="cmd">C:\&gt; stack</text>
+  <clipPath id="c13"><rect x="62" y="426" height="27" width="0">
+    <set attributeName="width" to="0" begin="loop.begin"/>
+    <set attributeName="width" to="0.0" begin="loop.begin+11.83s"/>
+    <animate attributeName="width" values="0.0;10.2;20.4;30.6;40.8;51.0;61.2;71.4;81.6;91.8;102.0;112.2;122.4;132.6;142.8;153.0;163.2;173.4;183.6;193.8;204.0;214.2;224.4;234.6;244.8;255.0;265.2;275.4;285.6;295.8;306.0;316.2;326.4;336.6;346.8;357.0;367.2;377.4;387.6;397.8;408.0;418.2;428.4;438.6;448.8;459.0;469.2;479.4;489.6;499.8;510.0;520.2;530.4;540.6;550.8;561.0;571.2;587.4" calcMode="discrete" begin="loop.begin+11.83s" dur="0.91s" fill="freeze"/>
+  </rect></clipPath>
+  <text x="64" y="443" clip-path="url(#c13)" class="out">Lua · JavaScript · Svelte · HTML · CSS · Git · Cloudflare</text>
+  <clipPath id="c15"><rect x="62" y="480" height="27" width="0">
+    <set attributeName="width" to="0" begin="loop.begin"/>
+    <set attributeName="width" to="51.0" begin="loop.begin+13.11s"/>
+    
+  </rect></clipPath>
+  <text x="64" y="497" clip-path="url(#c15)" class="cmd">C:\&gt;</text>
+  <rect class="cursor" x="115" y="483" width="10.2" height="19" opacity="0">
+    <set attributeName="opacity" to="0" begin="loop.begin"/>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" begin="loop.begin+13.11s" repeatCount="indefinite"/>
+  </rect>
+  </g>
+  <rect x="30" y="30" width="840" height="500" rx="26" fill="url(#scan)"/>
+  <rect x="30" y="30" width="840" height="500" rx="26" fill="url(#vignette)"/>
+  <rect x="30" y="30" width="840" height="500" rx="26" fill="#33ff66" opacity="0.02">
+    <animate attributeName="opacity" values="0.02;0.035;0.02;0.028;0.02" dur="3.7s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="842" cy="540" r="4" fill="#3dff6e"><animate attributeName="opacity" values="1;0.6;1" dur="2.4s" repeatCount="indefinite"/></circle>
+</svg>
